@@ -1,0 +1,3 @@
+Optional banner video: save a short, silent-friendly MP4 (10 to 20 seconds, under 8 MB) as
+hero.mp4 in this folder. It plays softly behind the headline, under the fireworks.
+Gallery photos: put gallery1.jpg to gallery8.jpg in the photos folder. They appear under "Celebration Moments".

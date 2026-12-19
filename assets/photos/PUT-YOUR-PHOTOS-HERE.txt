@@ -1,0 +1,6 @@
+Put your own photos in this folder. Use exactly these file names (JPG):
+venues.jpg  catering.jpg  decoration.jpg  photography.jpg  entertainment.jpg  makeup.jpg
+Each one appears on its category tile. Landscape or square, about 600 x 600 pixels or larger.
+Optional hero.jpg: big banner photo. Ask Claude to switch it on.
+
+Also: gallery1.jpg to gallery8.jpg (any of them). A "Celebration Moments" photo section appears automatically.
