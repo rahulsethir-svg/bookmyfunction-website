@@ -13,5 +13,5 @@ export const WHATSAPP = "919018403620";
 export const PHONES = ["9018403620", "9682143939"];
 
 // Social pages: paste the full address between the quotes. Empty = hidden.
-export const FACEBOOK = "";
-export const INSTAGRAM = "";
+export const FACEBOOK = "https://www.facebook.com/share/1CvfPGrQeN/";
+export const INSTAGRAM = "https://www.instagram.com/book.myfunction?hvrq=cnBjamdyNzE4NnNu";
