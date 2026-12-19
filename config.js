@@ -2,7 +2,7 @@
 // These values are not secrets. Your data is protected by the Firestore rules.
 export const firebaseConfig = {
   apiKey:  "AIzaSyDn5PRDjvS8OliBjUIqMBrthAa7QaMfNpk",
-  authDomain: "rahulsethir-svg.github.io",
+  authDomain:  "book-my-function-87cf8.firebaseapp.com",
   projectId:  "book-my-function-87cf8",
   storageBucket:  "book-my-function-87cf8.firebasestorage.app",
   messagingSenderId:  "968384534667",
