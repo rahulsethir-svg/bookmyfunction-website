@@ -1,7 +1,7 @@
 // Paste your Firebase WEB app settings here (Firebase console > Project settings > Your apps > Web app).
 // These values are not secrets. Your data is protected by the Firestore rules.
 export const firebaseConfig = {
-  apiKey: "PASTE_API_KEY",
+  apiKey:  "AIzaSyDn5PRDjvS8OliBjUIqMBrthAa7QaMfNpk",
   authDomain: "PASTE_AUTH_DOMAIN",
   projectId: "book-my-function-87cf8",
   storageBucket: "PASTE_STORAGE_BUCKET",
