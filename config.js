@@ -3,10 +3,10 @@
 export const firebaseConfig = {
   apiKey:  "AIzaSyDn5PRDjvS8OliBjUIqMBrthAa7QaMfNpk",
   authDomain: "rahulsethir-svg.github.io",
-  projectId: "book-my-function-87cf8",
-  storageBucket: "PASTE_STORAGE_BUCKET",
-  messagingSenderId: "PASTE_SENDER_ID",
-  appId: "PASTE_APP_ID"
+  projectId:  "book-my-function-87cf8",
+  storageBucket:  "book-my-function-87cf8.firebasestorage.app",
+  messagingSenderId:  "968384534667",
+  appId:  "1:968384534667:web:89f07e992c4406da305c8e"
 };
 
 export const WHATSAPP = "919018403620";
