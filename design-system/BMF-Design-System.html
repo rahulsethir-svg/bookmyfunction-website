@@ -1,0 +1,71 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; media-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'"><meta name="referrer" content="strict-origin-when-cross-origin"><meta name="format-detection" content="telephone=no"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Book My Function design system</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Poppins:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="bmf-tokens.css">
+<style>
+*{box-sizing:border-box}body{margin:0;background:var(--bmf-ivory);color:var(--bmf-ink);font-family:var(--bmf-font-body);line-height:1.6}
+main{max-width:980px;margin:0 auto;padding:32px 20px 72px}
+h1,h2,h3{font-family:var(--bmf-font-display);line-height:1.1;margin:0}
+h1{font-size:clamp(36px,6vw,56px);color:var(--bmf-plum)}h1 em{font-style:normal;color:var(--bmf-pink)}
+h2{font-size:28px;color:var(--bmf-plum);margin:48px 0 6px}p{margin:6px 0 14px;color:var(--bmf-muted)}
+.sw{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
+.sw div{border-radius:14px;overflow:hidden;border:1px solid var(--bmf-line);background:#fff;font-size:13px}
+.sw i{display:block;height:74px}.sw b{display:block;padding:8px 10px 0}.sw span{display:block;padding:0 10px 8px;color:var(--bmf-muted);font-size:12px}
+.row{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:14px 0}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;border-radius:var(--bmf-pill);font:600 15px var(--bmf-font-body);border:0;cursor:pointer;text-decoration:none}
+.p{background:var(--bmf-plum);color:#fff}.a{background:var(--bmf-amber);color:var(--bmf-ink)}.t{background:var(--bmf-teal-dark);color:#fff}.o{background:transparent;border:2px solid var(--bmf-plum);color:var(--bmf-plum)}
+.card{background:var(--bmf-surface);border:1px solid var(--bmf-line);border-radius:var(--bmf-radius-lg);box-shadow:var(--bmf-shadow);padding:18px;max-width:340px}
+.chip{display:inline-block;padding:5px 12px;border-radius:var(--bmf-pill);font-size:13px;font-weight:600}
+table{border-collapse:collapse;width:100%;font-size:14px}th,td{border:1px solid var(--bmf-line);padding:9px 11px;text-align:left}th{background:var(--bmf-tint)}
+code{background:var(--bmf-tint);padding:1px 6px;border-radius:6px;font-size:13px}
+.hero{display:flex;flex-wrap:wrap;gap:28px;align-items:center}.hero img{width:150px}
+.tscroll{overflow-x:auto}
+</style></head><body><main>
+<div class="hero"><img src="logo.png" alt="Book My Function logo"><div><h1>Book My <em>Function</em><br>design system</h1><p>One look for the website, the Android app, flyers and policies. Colours come straight from the logo: the plum canopy, pink scallops, amber ring and teal ring.</p></div></div>
+
+<h2>Colour</h2><p>Plum leads. Amber is the call-to-action highlight. Pink is used sparingly for emphasis. Teal means success and confirmation.</p>
+<div class="sw">
+<div><i style="background:#3B1452"></i><b>Plum</b><span>#3B1452 · primary, headers, buttons</span></div>
+<div><i style="background:#240A38"></i><b>Plum 900</b><span>#240A38 · status bar, footer</span></div>
+<div><i style="background:#4E1F6B"></i><b>Plum 700</b><span>#4E1F6B · hover, gradients</span></div>
+<div><i style="background:#D6246E"></i><b>Pink</b><span>#D6246E · emphasis, errors</span></div>
+<div><i style="background:#F5A50F"></i><b>Amber</b><span>#F5A50F · highlight buttons</span></div>
+<div><i style="background:#FFD27A"></i><b>Amber soft</b><span>#FFD27A · text on plum</span></div>
+<div><i style="background:#0B8F82"></i><b>Teal</b><span>#0B8F82 · success, confirmed</span></div>
+<div><i style="background:#0A6B63"></i><b>Teal dark</b><span>#0A6B63 · "Book now" pill</span></div>
+<div><i style="background:#FBF6F0"></i><b>Ivory</b><span>#FBF6F0 · page background</span></div>
+<div><i style="background:#F3ECF5"></i><b>Tint</b><span>#F3ECF5 · panels</span></div>
+<div><i style="background:#E4D9E8"></i><b>Line</b><span>#E4D9E8 · borders</span></div>
+<div><i style="background:#2A1238"></i><b>Ink</b><span>#2A1238 · body text</span></div>
+<div><i style="background:#6B5A75"></i><b>Muted</b><span>#6B5A75 · secondary text</span></div>
+</div>
+
+<h2>Type</h2><p><b>Baloo 2</b> for headings, the closest free match to the rounded wordmark. <b>Poppins</b> for everything else, as in the tagline. The Android app uses the phone's own sans-serif, bold for headings.</p>
+<div class="card" style="max-width:none"><h3 style="font-size:40px;color:var(--bmf-plum)">Plan every celebration</h3><h3 style="font-size:28px;margin-top:8px">Venue, catering and decor</h3><p style="font-size:16px;color:var(--bmf-ink)">Body 16px. Shaadi se party tak, sab ek jagah.</p><p style="font-size:13px">Caption 13px, muted.</p></div>
+
+<h2>Buttons and chips</h2>
+<div class="row"><button class="btn p">Book now</button><button class="btn a">Start planning</button><button class="btn t">Confirmed</button><button class="btn o">Learn more</button></div>
+<div class="row"><span class="chip" style="background:var(--bmf-tint);color:var(--bmf-plum)">Wedding</span><span class="chip" style="background:#FDE7F0;color:#A3134F">Pending</span><span class="chip" style="background:#DDF3F0;color:#0A6B63">Booked</span><span class="chip" style="background:#FFF1D1;color:#8A5A00">Quote sent</span></div>
+
+<h2>Cards</h2><div class="card"><h3 style="font-size:22px;color:var(--bmf-plum)">Royal Banquet Hall</h3><p>Samba · up to 400 guests</p><span class="chip" style="background:#DDF3F0;color:#0A6B63">Available</span></div>
+
+<h2>Rules</h2>
+<ul><li>One primary button per screen: plum for actions, amber for the main "start" moment.</li><li>Touch targets are at least 44px high.</li><li>Text on plum is ivory or amber soft. Text on amber is ink, never white.</li><li>Keep body text at 16px or larger, and contrast at WCAG AA or better.</li><li>Corners: 12px for inputs and buttons, 18px for cards, full pill for chips.</li></ul>
+
+
+<h2>The 7 methods, as rules</h2>
+<p>Each method from the checklist is applied on the website and the Android app. Where one doesn't fit a phone app, the app has a matching alternative.</p>
+<div class="tscroll"><table><tr><th>#</th><th>Method</th><th>Website</th><th>Android app</th></tr>
+<tr><td>1</td><td>Design system</td><td>Tokens in <code>bmf-tokens.css</code></td><td>Palette constants in <code>MainActivity</code></td></tr>
+<tr><td>2</td><td>Eight-point grid</td><td>All spacing snapped to 4 / 8 / 16 / 24 / 32 / 48 / 64 / 80 px</td><td><code>dp()</code> snaps to multiples of 4 (below 24) and 8 (above)</td></tr>
+<tr><td>3</td><td>Type scale</td><td>12 · 14 · 16 · 20 · 24 · 32 · 40 · 48 · 64 · 80 px</td><td><code>ts()</code> snaps text to 12 · 14 · 16 · 20 · 24 · 32 sp</td></tr>
+<tr><td>4</td><td>60-30-10 rule</td><td>60% ivory and white, 30% plum, 10% amber (pink and teal only as tiny accents)</td><td>Same split on every screen</td></tr>
+<tr><td>5</td><td>Three.js hero</td><td>Two interlocked rings from the logo, with floating confetti, behind the hero</td><td>Not used on phones. The splash logo animation is kept instead.</td></tr>
+<tr><td>6</td><td>ScrollTrigger</td><td>Scroll progress bar, section and card reveals, hero parallax</td><td>Screen blocks fade and rise in one after another</td></tr>
+<tr><td>7</td><td>Micro-interactions</td><td>Button ripple, press-in, nav underline, focus ring, input glow</td><td>Press-in on every button and card</td></tr></table></div>
+<h2>60-30-10</h2>
+<div style="display:flex;height:56px;border-radius:14px;overflow:hidden;border:1px solid var(--bmf-line)"><div style="flex:60;background:#FBF6F0;display:flex;align-items:center;justify-content:center;font-size:13px">60% ivory and white</div><div style="flex:30;background:#3B1452;color:#fff;display:flex;align-items:center;justify-content:center;font-size:13px">30% plum</div><div style="flex:10;background:#F5A50F;display:flex;align-items:center;justify-content:center;font-size:13px">10%</div></div>
+<h2>Spacing and type</h2>
+<p>Spacing: <code>4 · 8 · 16 · 24 · 32 · 48 · 64 · 80</code>. Type: <code>12 · 14 · 16 · 20 · 24 · 32 · 40 · 48 · 64 · 80</code>. Motion stays under 300 ms, except the hero, and is switched off for people who choose "reduce motion".</p>
+<h2>Android mapping</h2><div class="tscroll"><table><tr><th>Token</th><th>Java constant in MainActivity</th><th>Value</th></tr>
+<tr><td>Plum</td><td><code>MAROON</code> / <code>BURGUNDY</code></td><td>59,20,82</td></tr><tr><td>Amber</td><td><code>GOLD</code></td><td>245,165,15</td></tr><tr><td>Amber dark</td><td><code>GOLD_DARK</code></td><td>181,115,10</td></tr><tr><td>Ivory</td><td><code>IVORY</code></td><td>251,246,240</td></tr><tr><td>Ink</td><td><code>INK</code></td><td>42,18,56</td></tr><tr><td>Muted</td><td><code>MUTED</code></td><td>107,90,117</td></tr><tr><td>Tint</td><td><code>PALE_GREEN</code> (name kept)</td><td>243,236,245</td></tr><tr><td>Success</td><td><code>GOOD</code></td><td>11,143,130</td></tr><tr><td>Error</td><td><code>BAD</code></td><td>214,36,110</td></tr></table></div>
+</main></body></html>

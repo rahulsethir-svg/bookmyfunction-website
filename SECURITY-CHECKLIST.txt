@@ -1,0 +1,87 @@
+BOOK MY FUNCTION - SECURITY CHECKLIST
+=====================================
+DONE IN THE CODE = already in this package.  YOU DO = a few clicks only you can do.
+Nothing is "100% unhackable". This closes the common holes. Have a professional review it before big advertising.
+
+1. API KEYS
+   Done: no secret keys in the app or website. The Firebase key in google-services.json is not a secret.
+   You do: Google Cloud Console > APIs & Services > Credentials > the "Android key" > Application restrictions = Android apps.
+           Add package com.bookmyfunction.app and your SHA-1 (Firebase > Project settings > your app).
+
+2. .ENV / SECRET FILES
+   Done: .gitignore blocks .env, .jks, .pem, .key, service-account files.  Website and app use no .env.
+
+3. ADMIN
+   Done: the admin screens open only after a staff login, and the database rules check the staff role on the server
+         (staff/{uid} with active = true). Hiding a screen alone is not protection; the rules are.
+   You do: publish firestore.rules (see 16). Keep only 1-2 owners. Remove ex-staff (set active = false).
+
+4. LOGIN
+   Done: phone OTP for customers; staff use email + password; fingerprint lock stays on.
+   You do: Firebase > Authentication > Settings > turn on "Email enumeration protection".
+
+5. OWN DATA (people see only their own data)
+   Done: firestore.rules - customers read only their own bookings/requirements; vendors only their own bookings, bids,
+         documents; bids are never visible to customers; money records only to owner/manager.
+
+6. FORMS
+   Done: every text box in the app stops at 300 characters; phone numbers must match a real Indian mobile pattern;
+         the database rules also reject oversized text and wrong values.
+
+7. XSS (scripts injected through text)
+   Done: the app shows text as plain text (no HTML). The policy viewer has JavaScript switched off, cannot open other
+         files, and sends web links to the browser. The website has no forms or user text on it, and a
+         Content-Security-Policy on every page.
+
+8. RATE LIMIT
+   Done: 5 wrong passwords = a wait (1 min, doubling up to 15 min). Firebase also limits OTP and password attempts itself.
+   You do: Firebase > Authentication > Settings > SMS region policy = India only (stops SMS abuse).
+           Google Cloud > Billing > Budgets & alerts: set an alert at Rs 500 and Rs 2,000.
+
+9. ENDPOINTS
+   Done: the app has no server of its own. It talks only to Firebase, and only over HTTPS (cleartext traffic is blocked).
+
+10. CORS
+   Done: nothing to open. The website calls no servers. (CORS only matters for a custom server, which you do not have.)
+
+11. HEADERS
+   Done: the website sends a Content-Security-Policy, referrer policy and safe link settings from inside the page.
+   You do (optional, stronger): put the domain behind Cloudflare (free) - it adds HSTS, X-Frame-Options and more.
+           GitHub Pages cannot set custom headers by itself.
+
+12. DEBUG OFF
+   Done: a release APK is now built as well (not debuggable). Crash details are stored and shown only in the test
+         (debug) APK. GitHub > Actions > the run > Artifacts: "BookMyFunction-release-apk".
+   You do: for Google Play, create your OWN release key, keep it OFFLINE (never on GitHub) and sign with it.
+
+13. UPDATES
+   Done: .github/dependabot.yml - GitHub will open a pull request whenever a library or build tool has a newer
+         version. Accept them after the build turns green.
+   You do: GitHub > Settings > Code security: turn ON "Dependabot alerts" and "Secret scanning".
+
+14. CLEAN UP
+   Done: I checked the website files (nothing unused) and searched the app for debug logging: none that prints personal data.
+   You do: delete old test users in Firebase > Authentication, and old test documents in Firestore.
+
+15. FILES (uploads)
+   Done: pictures are compressed and small before saving; the database rules limit who can add them.
+
+16. DATABASE
+   Done: firestore.rules (24 rules, default = deny everything else).
+   You do: Firebase > Firestore Database > Rules > paste the whole file > Publish. Never use "test mode".
+           Then test: customer login, a booking, vendor login, a bid, staff login, a message. If something says
+           "permission denied", take a photo and send it.
+
+17. PASSWORDS
+   Done: new customer and staff passwords need 8+ characters with a letter and a number. Passwords are stored and hashed
+         by Firebase Authentication - we never store them.
+
+18. GIT SECRETS
+   Done: .gitignore, SECURITY.md. Keep the app repository PRIVATE.
+   You do: turn on GitHub "Secret scanning" (see 13). If you ever paste a secret into GitHub by mistake, change
+           that secret immediately - deleting the file is not enough.
+
+WHAT CANNOT BE DONE FROM HERE
+- The rules were written by reading the app's code; I could not run them against your real Firebase. Test after publishing.
+- Item 19 of the list was not visible in your screenshots. Send it and I will add it.
+- A professional penetration test is the next level when you have many customers.
