@@ -1,0 +1,13 @@
+BOOK MY FUNCTION WEBSITE - V11 PORTAL UPDATE
+
+Added dedicated pages: login.html, staff-login.html, admin-login.html, customer-dashboard.html, staff-workspace.html.
+Homepage Login/Sign up and footer Staff login now navigate to separate pages. Existing homepage design, animations, assets, legal pages, and existing request/vendor workflows are retained.
+
+Role routing: owner/manager get management tabs; booking gets enquiries/bookings; onboarding gets vendor approvals; all active staff get vendor list. Customer dashboard reads the signed-in phone number's own requirements and can create a request in requirements + openRequests.
+
+IMPORTANT BEFORE PRODUCTION:
+1. The supplied firebase-config.js appId currently has an Android app ID format. Add/register a Firebase Web App and use its exact web appId and apiKey/authDomain/projectId/storageBucket/messagingSenderId.
+2. This ZIP does not include firestore.rules. The Android app's current rules must be supplied and reviewed/updated before deployment. UI role checks are not a security boundary. Firestore rules must enforce owner/manager/booking/onboarding/customer access on the server.
+3. Firebase Authentication > Settings > Authorized domains must include the deployed website domain.
+4. Firebase phone OTP/reCAPTCHA and all collection operations require real-project testing. Not tested against live Firebase.
+5. Vendor approval, booking confirmation, staff creation/role changes remain in the Android app pending schema/rules parity audit.
